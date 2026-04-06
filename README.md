@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hi, I'm Josh 👋
 
-<!--
-**Axle2222/Axle2222** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Pursuing B.S. Cybersecurity at WGU
+🔐 Purple team focus — offensive + defensive security
+🏠 Building a Proxmox home lab with Active Directory, pfSense, and Wazuh SIEM
+🛠️ Tools: Kali Linux, Burp Suite, Nmap, Metasploit, BloodHound, Wazuh
+📍 Honolulu,HI
 
-Here are some ideas to get you started:
+## 🔗 Find Me
+- TryHackMe: https://tryhackme.com/p/Axlebot
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+
+## 🚀 Current Projects
+- [ ] CompTIA Security+ (in progress)
+- [ ] Home lab — Proxmox + AD + SIEM
+- [x] OSINT research — Sherlock, Maigret, SpiderFoot
+- [x] Hardware security — Flipper Zero + ESP32
